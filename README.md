@@ -58,6 +58,30 @@ Ratios are against each variant's base background. Values below 4.5:1 carry a �
 | `gruvbox-material-light-soft` | `#f2e5bc` | 6.6 | 5.1 | fg1 `#4f3829` **8.6** | 3.8† | 3.8† | 3.1† | 4.3† | 4.0† | 3.9† | 3.3† |
 <!-- CONTRAST:END -->
 
+## Gallery
+
+Every variant rendered from its own skin colours with the same scene (prompt, tool calls, code block, diff, status bar). These are colour-accurate mock-ups produced by [`scripts/render_gallery.py`](scripts/render_gallery.py), not captures of the live Hermes TUI or Desktop. Click an image for full size.
+
+### Gruvbox
+
+| | Hard | Medium | Soft |
+|---|:-:|:-:|:-:|
+| **Dark** | [<img src="images/gruvbox-dark-hard.png" width="300" alt="gruvbox-dark-hard">](images/gruvbox-dark-hard.png)<br>`gruvbox-dark-hard` | [<img src="images/gruvbox-dark-medium.png" width="300" alt="gruvbox-dark-medium">](images/gruvbox-dark-medium.png)<br>`gruvbox-dark-medium` | [<img src="images/gruvbox-dark-soft.png" width="300" alt="gruvbox-dark-soft">](images/gruvbox-dark-soft.png)<br>`gruvbox-dark-soft` |
+| **Light** | [<img src="images/gruvbox-light-hard.png" width="300" alt="gruvbox-light-hard">](images/gruvbox-light-hard.png)<br>`gruvbox-light-hard` | [<img src="images/gruvbox-light-medium.png" width="300" alt="gruvbox-light-medium">](images/gruvbox-light-medium.png)<br>`gruvbox-light-medium` | [<img src="images/gruvbox-light-soft.png" width="300" alt="gruvbox-light-soft">](images/gruvbox-light-soft.png)<br>`gruvbox-light-soft` |
+
+### Gruvbox Material
+
+| | Hard | Medium | Soft |
+|---|:-:|:-:|:-:|
+| **Dark** | [<img src="images/gruvbox-material-dark-hard.png" width="300" alt="gruvbox-material-dark-hard">](images/gruvbox-material-dark-hard.png)<br>`gruvbox-material-dark-hard` | [<img src="images/gruvbox-material-dark-medium.png" width="300" alt="gruvbox-material-dark-medium">](images/gruvbox-material-dark-medium.png)<br>`gruvbox-material-dark-medium` | [<img src="images/gruvbox-material-dark-soft.png" width="300" alt="gruvbox-material-dark-soft">](images/gruvbox-material-dark-soft.png)<br>`gruvbox-material-dark-soft` |
+| **Light** | [<img src="images/gruvbox-material-light-hard.png" width="300" alt="gruvbox-material-light-hard">](images/gruvbox-material-light-hard.png)<br>`gruvbox-material-light-hard` | [<img src="images/gruvbox-material-light-medium.png" width="300" alt="gruvbox-material-light-medium">](images/gruvbox-material-light-medium.png)<br>`gruvbox-material-light-medium` | [<img src="images/gruvbox-material-light-soft.png" width="300" alt="gruvbox-material-light-soft">](images/gruvbox-material-light-soft.png)<br>`gruvbox-material-light-soft` |
+
+### Neutral
+
+| Dark | Light |
+|:-:|:-:|
+| [<img src="images/gruvbox-neutral-dark.png" width="440" alt="gruvbox-neutral-dark">](images/gruvbox-neutral-dark.png)<br>`gruvbox-neutral-dark` | [<img src="images/gruvbox-neutral-light.png" width="440" alt="gruvbox-neutral-light">](images/gruvbox-neutral-light.png)<br>`gruvbox-neutral-light` |
+
 ## Development
 
 `palettes.json` is the single source of truth. Never edit `desktop/plugin.js`, `skins/*.yaml`, `plugin.yaml` or the table above by hand:
@@ -67,6 +91,7 @@ python3 scripts/generate.py          # regenerate
 python3 scripts/generate.py --check  # CI: fail if outputs drift
 node --check desktop/plugin.js
 hermes plugins validate .
+python3 scripts/render_gallery.py    # re-render images/ (needs Chrome)
 ```
 
 The design lives in `openspec/changes/add-gruvbox-themes/`.
