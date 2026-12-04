@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "id": "gruvbox-themes",
+    "label": "Gruvbox Themes",
+    "version": "1.0.0",
+    "author": "Mason Fox",
+    "homepage": "https://github.com/masonfox/gruvbox-themes-for-hermes",
+    "skinPrefix": "gruvbox-",
+    "themePrefix": "gb-",
+    "sources": {
+      "gruvbox": "https://github.com/morhetz/gruvbox (MIT, Pavel Pertsov) - colors/gruvbox.vim",
+      "gruvbox-material": "https://github.com/sainnhe/gruvbox-material (MIT, sainnhe) - autoload/gruvbox_material.vim, palette 'material'"
+    }
+  },
+  "typography": {
+    "fontSans": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Noto Color Emoji\"",
+    "fontMono": "ui-monospace, \"SF Mono\", \"Cascadia Mono\", \"Cascadia Code\", Menlo, Consolas, \"DejaVu Sans Mono\", monospace, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Noto Color Emoji\""
+  },
+  "primaryPreference": {
+    "dark": ["orange", "yellow", "aqua", "blue", "green", "red", "purple"],
+    "light": ["orange", "blue", "aqua", "red", "green", "purple", "yellow"]
+  },
+  "accentSets": {
+    "gruvbox-bright": {"red": "#fb4934", "green": "#b8bb26", "yellow": "#fabd2f", "blue": "#83a598", "purple": "#d3869b", "aqua": "#8ec07c", "orange": "#fe8019"},
+    "gruvbox-neutral": {"red": "#cc241d", "green": "#98971a", "yellow": "#d79921", "blue": "#458588", "purple": "#b16286", "aqua": "#689d6a", "orange": "#d65d0e"},
+    "gruvbox-faded": {"red": "#9d0006", "green": "#79740e", "yellow": "#b57614", "blue": "#076678", "purple": "#8f3f71", "aqua": "#427b58", "orange": "#af3a03"},
+    "material-dark": {"red": "#ea6962", "green": "#a9b665", "yellow": "#d8a657", "blue": "#7daea3", "purple": "#d3869b", "aqua": "#89b482", "orange": "#e78a4e"},
+    "material-light": {"red": "#c14a4a", "green": "#6c782e", "yellow": "#b47109", "blue": "#45707a", "purple": "#945e80", "aqua": "#4c7a5d", "orange": "#c35e0a"}
+  },
+  "variants": [
+    {
+      "id": "dark-hard", "label": "Gruvbox Dark Hard", "mode": "dark", "family": "gruvbox",
+      "description": "Gruvbox dark, hard contrast",
+      "surface": {"base": "#1d2021", "raised": "#3c3836", "overlay": "#504945", "border": "#665c54", "strong": "#7c6f64"},
+      "text": "#ebdbb2", "muted": "#a89984", "gray": "#928374",
+      "accents": "gruvbox-bright", "ansiNormal": "gruvbox-neutral", "ansiBright": "gruvbox-bright"
+    },
+    {
+      "id": "dark-medium", "label": "Gruvbox Dark Medium", "mode": "dark", "family": "gruvbox",
+      "description": "Gruvbox dark, medium contrast",
+      "surface": {"base": "#282828", "raised": "#3c3836", "overlay": "#504945", "border": "#665c54", "strong": "#7c6f64"},
+      "text": "#ebdbb2", "muted": "#a89984", "gray": "#928374",
+      "accents": "gruvbox-bright", "ansiNormal": "gruvbox-neutral", "ansiBright": "gruvbox-bright"
+    },
+    {
+      "id": "dark-soft", "label": "Gruvbox Dark Soft", "mode": "dark", "family": "gruvbox",
+      "description": "Gruvbox dark, soft contrast",
+      "surface": {"base": "#32302f", "raised": "#3c3836", "overlay": "#504945", "border": "#665c54", "strong": "#7c6f64"},
+      "text": "#ebdbb2", "muted": "#a89984", "gray": "#928374",
+      "accents": "gruvbox-bright", "ansiNormal": "gruvbox-neutral", "ansiBright": "gruvbox-bright"
+    },
+    {
+      "id": "light-hard", "label": "Gruvbox Light Hard", "mode": "light", "family": "gruvbox",
+      "description": "Gruvbox light, hard contrast",
+      "surface": {"base": "#f9f5d7", "raised": "#ebdbb2", "overlay": "#d5c4a1", "border": "#bdae93", "strong": "#a89984"},
+      "text": "#3c3836", "muted": "#665c54", "gray": "#928374",
+      "accents": "gruvbox-faded", "ansiNormal": "gruvbox-faded", "ansiBright": "gruvbox-faded"
+    },
+    {
+      "id": "light-medium", "label": "Gruvbox Light Medium", "mode": "light", "family": "gruvbox",
+      "description": "Gruvbox light, medium contrast",
+      "surface": {"base": "#fbf1c7", "raised": "#ebdbb2", "overlay": "#d5c4a1", "border": "#bdae93", "strong": "#a89984"},
+      "text": "#3c3836", "muted": "#665c54", "gray": "#928374",
+      "accents": "gruvbox-faded", "ansiNormal": "gruvbox-faded", "ansiBright": "gruvbox-faded"
+    },
+    {
+      "id": "light-soft", "label": "Gruvbox Light Soft", "mode": "light", "family": "gruvbox",
+      "description": "Gruvbox light, soft contrast",
+      "surface": {"base": "#f2e5bc", "raised": "#ebdbb2", "overlay": "#d5c4a1", "border": "#bdae93", "strong": "#a89984"},
+      "text": "#3c3836", "muted": "#665c54", "gray": "#928374",
+      "accents": "gruvbox-faded", "ansiNormal": "gruvbox-faded", "ansiBright": "gruvbox-faded"
+    },
+    {
+      "id": "neutral-dark", "label": "Gruvbox Neutral Dark", "mode": "dark", "family": "neutral",
+      "description": "Gruvbox dark medium with the neutral accent set",
+      "surface": {"base": "#282828", "raised": "#3c3836", "overlay": "#504945", "border": "#665c54", "strong": "#7c6f64"},
+      "text": "#ebdbb2", "muted": "#a89984", "gray": "#928374",
+      "accents": "gruvbox-neutral", "ansiNormal": "gruvbox-neutral", "ansiBright": "gruvbox-bright"
+    },
+    {
+      "id": "neutral-light", "label": "Gruvbox Neutral Light", "mode": "light", "family": "neutral",
+      "description": "Gruvbox light medium with the neutral accent set",
+      "surface": {"base": "#fbf1c7", "raised": "#ebdbb2", "overlay": "#d5c4a1", "border": "#bdae93", "strong": "#a89984"},
+      "text": "#3c3836", "muted": "#665c54", "gray": "#928374",
+      "accents": "gruvbox-neutral", "ansiNormal": "gruvbox-neutral", "ansiBright": "gruvbox-faded"
+    },
+    {
+      "id": "material-dark-hard", "label": "Gruvbox Material Dark Hard", "mode": "dark", "family": "material",
+      "description": "Gruvbox Material (sainnhe) dark, hard background",
+      "surface": {"base": "#1d2021", "raised": "#282828", "overlay": "#3c3836", "border": "#504945", "strong": "#7c6f64"},
+      "text": "#d4be98", "muted": "#a89984", "gray": "#928374",
+      "accents": "material-dark", "ansiNormal": "material-dark", "ansiBright": "material-dark"
+    },
+    {
+      "id": "material-dark-medium", "label": "Gruvbox Material Dark Medium", "mode": "dark", "family": "material",
+      "description": "Gruvbox Material (sainnhe) dark, medium background",
+      "surface": {"base": "#282828", "raised": "#32302f", "overlay": "#45403d", "border": "#5a524c", "strong": "#7c6f64"},
+      "text": "#d4be98", "muted": "#a89984", "gray": "#928374",
+      "accents": "material-dark", "ansiNormal": "material-dark", "ansiBright": "material-dark"
+    },
+    {
+      "id": "material-dark-soft", "label": "Gruvbox Material Dark Soft", "mode": "dark", "family": "material",
+      "description": "Gruvbox Material (sainnhe) dark, soft background",
+      "surface": {"base": "#32302f", "raised": "#3c3836", "overlay": "#504945", "border": "#665c54", "strong": "#7c6f64"},
+      "text": "#d4be98", "muted": "#a89984", "gray": "#928374",
+      "accents": "material-dark", "ansiNormal": "material-dark", "ansiBright": "material-dark"
+    },
+    {
+      "id": "material-light-hard", "label": "Gruvbox Material Light Hard", "mode": "light", "family": "material",
+      "description": "Gruvbox Material (sainnhe) light, hard background",
+      "surface": {"base": "#f9f5d7", "raised": "#f5edca", "overlay": "#f2e5bc", "border": "#ebdbb2", "strong": "#a89984"},
+      "text": "#654735", "muted": "#665c54", "gray": "#928374",
+      "accents": "material-light", "ansiNormal": "material-light", "ansiBright": "material-light", "primaryFallback": {"name": "fg1", "color": "#4f3829"}
+    },
+    {
+      "id": "material-light-medium", "label": "Gruvbox Material Light Medium", "mode": "light", "family": "material",
+      "description": "Gruvbox Material (sainnhe) light, medium background",
+      "surface": {"base": "#fbf1c7", "raised": "#f4e8be", "overlay": "#eee0b7", "border": "#ddccab", "strong": "#a89984"},
+      "text": "#654735", "muted": "#665c54", "gray": "#928374",
+      "accents": "material-light", "ansiNormal": "material-light", "ansiBright": "material-light", "primaryFallback": {"name": "fg1", "color": "#4f3829"}
+    },
+    {
+      "id": "material-light-soft", "label": "Gruvbox Material Light Soft", "mode": "light", "family": "material",
+      "description": "Gruvbox Material (sainnhe) light, soft background",
+      "surface": {"base": "#f2e5bc", "raised": "#eddeb5", "overlay": "#e6d5ae", "border": "#d5c4a1", "strong": "#a89984"},
+      "text": "#654735", "muted": "#665c54", "gray": "#928374",
+      "accents": "material-light", "ansiNormal": "material-light", "ansiBright": "material-light", "primaryFallback": {"name": "fg1", "color": "#4f3829"}
+    }
+  ]
+}
