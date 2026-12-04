@@ -19,3 +19,18 @@ jobs:
         run: python3 scripts/generate.py --check
       - name: Desktop plugin parses
         run: node --check desktop/plugin.js
+
+  version-bump:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # base branch and tags are needed for the comparison
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Version is greater than the base branch and existing tags
+        env:
+          BASE_REF: origin/${{ github.base_ref }}
+        run: python3 scripts/check_version_bump.py

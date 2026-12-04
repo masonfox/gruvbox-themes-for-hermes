@@ -850,7 +850,7 @@ function followCliSkins(ctx) {
 export default {
   id: ID,
   name: 'Gruvbox Themes',
-  version: '1.0.0',
+  version: '1.1.0',
   description: '14 Gruvbox palettes (Gruvbox, Neutral, Gruvbox Material) for Hermes Desktop.',
   register(ctx) {
     ctx.registerMany(THEMES.map(t => ({

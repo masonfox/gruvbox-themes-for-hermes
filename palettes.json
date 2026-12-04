@@ -2,7 +2,7 @@
   "meta": {
     "id": "gruvbox-themes",
     "label": "Gruvbox Themes",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Mason Fox",
     "homepage": "https://github.com/masonfox/gruvbox-themes-for-hermes",
     "skinPrefix": "gruvbox-",
