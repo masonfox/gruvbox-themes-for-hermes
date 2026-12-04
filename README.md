@@ -71,6 +71,21 @@ hermes plugins validate .
 
 The design lives in `openspec/changes/add-gruvbox-themes/`.
 
+## Releasing
+
+Every merge to `main` is tagged and released automatically; the version is the
+only thing you manage.
+
+1. Bump `meta.version` in `palettes.json` (plain `X.Y.Z`, no `v` prefix).
+2. Run `python3 scripts/generate.py` (rewrites `plugin.yaml` and `desktop/plugin.js`).
+3. Commit all three files with your change.
+
+CI on pull requests (`version-bump`) fails unless the version is strictly greater
+than `main` and than every existing `vX.Y.Z` tag. On push to `main`, the `release`
+workflow creates an annotated tag `vX.Y.Z` and a GitHub Release with generated
+notes; it is safe to re-run and never moves an existing tag. Check locally with
+`python3 scripts/check_version_bump.py origin/main`.
+
 ## Attribution
 
 - **Gruvbox** palette © Pavel Pertsov ([morhetz/gruvbox](https://github.com/morhetz/gruvbox)), MIT.
