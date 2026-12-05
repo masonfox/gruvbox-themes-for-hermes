@@ -13,9 +13,11 @@ Skins are named `gruvbox-<variant>` (e.g. `gruvbox-dark-medium`, `gruvbox-materi
 ## Install
 
 ```sh
-hermes plugins install masonfox/gruvbox-themes-for-hermes --no-enable
+hermes plugins install masonfox/hermes-gruvbox --no-enable
 hermes plugins enable gruvbox-themes
 ```
+
+The repo is `hermes-gruvbox`, but the installed plugin keeps the manifest name `gruvbox-themes` (Hermes names the plugin directory from `plugin.yaml`, not the repo), so existing installs, enable state and skin paths keep working.
 
 Installing never activates a theme. The plugin registers the Desktop themes; pick one in Hermes Desktop's theme picker.
 
